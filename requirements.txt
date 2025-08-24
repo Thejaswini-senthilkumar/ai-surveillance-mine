@@ -1,0 +1,8 @@
+ultralytics==8.2.103
+opencv-python
+numpy
+pandas
+supervision==0.21.0
+streamlit
+python-dotenv
+cryptography
